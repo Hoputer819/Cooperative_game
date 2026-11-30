@@ -11,6 +11,7 @@ public class UpBlock : Block
 
         if (fanPlayer.up && isTrigger)
         {
+            triggered = false;
             coolTime = 100;
             if (obj.transform.localScale.x < 1f)
             {
@@ -30,11 +31,11 @@ public class UpBlock : Block
 
         else if(triggered && !isTrigger)
         {
+            triggered = false;
             if (obj.transform.localScale.x > 0.21f)
             {
                 obj.transform.localScale -= new Vector3(0.2f, 0.2f, 0.2f);
             }
-            triggered = false;
         }
     }
 }

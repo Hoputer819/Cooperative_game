@@ -9,8 +9,9 @@ public class DownBlock : Block
     {
         timer += Time.deltaTime;
 
-        if (fanPlayer.up && isTrigger)
+        if (fanPlayer.down && isTrigger)
         {
+            triggered = false;
             coolTime = 100;
             if (obj.transform.localScale.x < 1f)
             {
@@ -19,7 +20,7 @@ public class DownBlock : Block
             Destroy(collision.gameObject);
         }
 
-        else if (fanPlayer.down && !isTrigger && timer > coolTime)
+        else if (fanPlayer.up && !isTrigger && timer > coolTime)
         {
             if (obj.transform.localScale.x > 0.21f)
             {
@@ -30,11 +31,11 @@ public class DownBlock : Block
 
         else if (triggered && !isTrigger)
         {
+            triggered = false;
             if (obj.transform.localScale.x > 0.21f)
             {
                 obj.transform.localScale -= new Vector3(0.2f, 0.2f, 0.2f);
             }
-            triggered = false;
         }
     }
 }

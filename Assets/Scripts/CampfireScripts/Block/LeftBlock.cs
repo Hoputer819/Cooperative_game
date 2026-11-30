@@ -9,8 +9,9 @@ public class LeftBlock : Block
     {
         timer += Time.deltaTime;
 
-        if (fanPlayer.up && isTrigger)
+        if (fanPlayer.left && isTrigger)
         {
+            triggered = false;
             coolTime = 100;
             if (obj.transform.localScale.x < 1f)
             {
@@ -19,7 +20,7 @@ public class LeftBlock : Block
             Destroy(collision.gameObject);
         }
 
-        else if (fanPlayer.left && !isTrigger && timer > coolTime)
+        else if (fanPlayer.up && !isTrigger && timer > coolTime)
         {
             if (obj.transform.localScale.x > 0.21f)
             {
@@ -30,11 +31,11 @@ public class LeftBlock : Block
 
         else if (triggered && !isTrigger)
         {
+            triggered = false;
             if (obj.transform.localScale.x > 0.21f)
             {
                 obj.transform.localScale -= new Vector3(0.2f, 0.2f, 0.2f);
             }
-            triggered = false;
         }
     }
 }
