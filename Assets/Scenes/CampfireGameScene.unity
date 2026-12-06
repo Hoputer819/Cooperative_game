@@ -150,6 +150,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AnimalsSpawner
   animalsPrefab: {fileID: 1192846109402236618, guid: 1a5eea2461c880949a9af2b4f4f289a6, type: 3}
   campfire: {fileID: 1372183357}
+  wolf1: {fileID: 7646900841682558874, guid: 45a91649b8e5a2447be624fbe7212d5c, type: 3}
+  wolf2: {fileID: 1268903643773159204, guid: f44afba391dc3534e8e1a2284a64b6aa, type: 3}
+  wolf3: {fileID: 6893583599852268477, guid: a024b1418d5ffb6459ca5da3bb3ad775, type: 3}
+  wolf4: {fileID: 5486520280129268774, guid: c65bb8bdc52173947b3ef427ec0d5f64, type: 3}
+  wolf5: {fileID: -58169093945655615, guid: 1f198e9d34af4874cb60d159efa1e05a, type: 3}
+  wolf6: {fileID: 8385149260711246351, guid: d93942ec8330a914590e3bff779282ea, type: 3}
+  wolf7: {fileID: -3076804091742571922, guid: 6be382c1f1df5e14d9b074d8a2b3a449, type: 3}
+  wolf8: {fileID: 5624696776839052131, guid: 09f2ed3dc7b5d8a4eacf8b69d8865244, type: 3}
 --- !u!4 &52158817
 Transform:
   m_ObjectHideFlags: 0
@@ -2938,6 +2946,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RhythmSquare
   blockPrefab: {fileID: 8371177535479717783, guid: 292ca6bbf5017c247b49d0f5b2473277, type: 3}
+  timeInterval: 1
 --- !u!331 &2001327342
 SpriteMask:
   m_ObjectHideFlags: 0
@@ -3105,7 +3114,7 @@ Transform:
   m_GameObject: {fileID: 2025874624}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.9, y: 2, z: 0}
+  m_LocalPosition: {x: -3.95, y: 2.5, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3365,7 +3374,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
+  m_Sprite: {fileID: 666554706810588367, guid: 563e153c75191da49889ffe6063fb7ce, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -3384,8 +3393,8 @@ Transform:
   m_GameObject: {fileID: 2071843703}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -2.1, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalPosition: {x: -0.15, y: -2, z: 0}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -3411,6 +3420,14 @@ MonoBehaviour:
   - {fileID: 1638543495}
   - {fileID: 746672606}
   - {fileID: 2025874627}
+  hunter1: {fileID: 1081758357965477440, guid: 383303e1698ca3d448512560e2889bdb, type: 3}
+  hunter2: {fileID: -4168627358230242233, guid: 12e62d962c587d94a87923703223e5dd, type: 3}
+  hunter3: {fileID: -3690268009576549457, guid: de84fc203fe8e0d4398dd97dc859d93a, type: 3}
+  hunter4: {fileID: 6872199933496104899, guid: 506541a47931564428ca2e4c07ae80af, type: 3}
+  hunter5: {fileID: 666554706810588367, guid: 563e153c75191da49889ffe6063fb7ce, type: 3}
+  hunter6: {fileID: -4472591792080697994, guid: c0249e1580a14fb44a9b882dc9fc60f8, type: 3}
+  hunter7: {fileID: 4224802516886453292, guid: 483ea821d6035d444bdcd2aa6bd045b8, type: 3}
+  hunter8: {fileID: -2999409324627048142, guid: ff30cdd256c89fb41b6f9e3565a171df, type: 3}
 --- !u!114 &2071843707
 MonoBehaviour:
   m_ObjectHideFlags: 0

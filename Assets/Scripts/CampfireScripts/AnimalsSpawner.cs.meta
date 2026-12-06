@@ -1,2 +1,21 @@
 fileFormatVersion: 2
 guid: 15241ca2a94812243bb2949f2710eebb
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - animalsPrefab: {instanceID: 0}
+  - campfire: {instanceID: 0}
+  - wolf1: {fileID: 7646900841682558874, guid: 45a91649b8e5a2447be624fbe7212d5c, type: 3}
+  - wolf2: {fileID: 1268903643773159204, guid: f44afba391dc3534e8e1a2284a64b6aa, type: 3}
+  - wolf3: {fileID: 6893583599852268477, guid: a024b1418d5ffb6459ca5da3bb3ad775, type: 3}
+  - wolf4: {fileID: 5486520280129268774, guid: c65bb8bdc52173947b3ef427ec0d5f64, type: 3}
+  - wolf5: {fileID: -58169093945655615, guid: 1f198e9d34af4874cb60d159efa1e05a, type: 3}
+  - wolf6: {fileID: 8385149260711246351, guid: d93942ec8330a914590e3bff779282ea, type: 3}
+  - wolf7: {fileID: 5624696776839052131, guid: 09f2ed3dc7b5d8a4eacf8b69d8865244, type: 3}
+  - wolf8: {fileID: -3076804091742571922, guid: 6be382c1f1df5e14d9b074d8a2b3a449, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

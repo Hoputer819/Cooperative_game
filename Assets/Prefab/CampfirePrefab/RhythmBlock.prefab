@@ -106,7 +106,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8c46af2bb54bf4d48a06177db86693af, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RhythmBlock
-  speed: 1
+  speed: 2
 --- !u!50 &5604429825651307595
 Rigidbody2D:
   serializedVersion: 5

@@ -15,7 +15,7 @@ public class UpBlock : Block
             coolTime = 100;
             if (obj.transform.localScale.x < 1f)
             {
-                obj.transform.localScale += new Vector3(0.2f, 0.2f, 0.2f);
+                obj.transform.localScale += new Vector3(0.25f, 0.25f, 0.25f);
             }
             Destroy(collision.gameObject);
         }
