@@ -6,7 +6,7 @@ public class CampfireTimer : MonoBehaviour
 {
 
     public TMP_Text timerText;
-    private float time = 0f;
+    public float time = 0f;
     private int seconds;
     private int minuites;
     int count;
